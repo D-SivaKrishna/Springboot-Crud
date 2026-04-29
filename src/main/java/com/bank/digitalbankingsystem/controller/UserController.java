@@ -52,4 +52,9 @@ public class UserController {
     public User getByUsername(@PathVariable String username) {
         return service.getUserByUsername(username);
     }
+    
+    @DeleteMapping("/delete/{id}")
+    public String deleteById(@PathVariable long id) {
+    	return service.deleteUserById(id);
+}
 }
